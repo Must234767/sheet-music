@@ -31,7 +31,7 @@ bassoon = \fixed c' {
   % II. THE WINTER STORM
   \tempo "Allegro agitato" 4 = 116
 
-  e'8 \mf( fis g a b a g fis) |
+  e'8 \mf( fis' g' a' b' a' g' fis'') |
   e,8( g, b, e a g fis e) |
   d8( c b, a, g, a, b, d) |
   e2. r4 |
@@ -41,7 +41,7 @@ bassoon = \fixed c' {
 
   b,2\p( e4 d) |
   c2( b,4 a,) |
-  g,4( b, d' c') |
+  g,4( b, d c) |
   b2. r4 |
 
   % IV. THE STRUGGLE
@@ -64,40 +64,47 @@ bassoon = \fixed c' {
 % ==========================================
 % OBOE - THE WINTER WIND
 % ==========================================
+
 oboe = \fixed c' {
   \clef treble
   \global
 
-  % Frozen world
-  r2 b4\p( a) |
-  g4 fis 
-  e4 d |
-  b2 
+  % I. THE FROZEN WORLD
+  % Oboe introduces the winter wind
+  r2 b'4\p( a') |
+  g'2 fis'4 e' |
+  d'2 b'2 |
+  e'1 |
 
-  % Storm
-  e8  fis g a b a g fis |
-  e''4( d'' c'' b') |
-  a'8( b' c'' d'' e'' d'' c'' b') |
-  e''2. r4 |
+  % II. THE WINTER STORM
+  % Oboe plays first, trumpet waits
+  e'8\mf( fis' g' a' b' a' g' fis') |
+  e'2 d'4 c' |
+  b2 a |
+  e'2. r4 |
 
-  % Alone in the snow
+  % III. ALONE IN THE SNOW
+  % A delicate conversation with the trumpet
   g'2\p( fis'4 e') |
   d'2( e'4 fis') |
   g'2( b'4 a') |
-  g'1 |
+  g1 |
 
-  % Struggle
-  b'4\f( e'' g'' e'') |
-  fis''2( e''4 d'') |
-  b'4( d'' e'' fis'') |
-  g''2 fis'' |
+  % IV. THE STRUGGLE
+  % Oboe makes a short statement
+  b4\f( e8 fis g4 e) |
+  d2 c4 b' |
+  a2 b4 d |
+  e'1 |
 
-  % First light
-  d''2\mp( b'4 a') |
-  g'2( b'4 d'') |
-  e''2( d''4 b') |
+  % V. THE FIRST LIGHT
+  % Oboe returns with a quiet resolution
+  d1 \mp( b1 a1) |
+  g'1( b'1 d) |
+  e2( d4 b) |
   g'1\pp
 }
+
 
 
 % ==========================================
@@ -108,38 +115,40 @@ trumpet = \fixed c' {
   \clef treble
   \global
 
-  % Frozen world
+  % I. THE FROZEN WORLD
+  % Trumpet answers the oboe
+  r1 |
   r1 |
   r2 e'4\p( g') |
   b'2( a') |
-  g'1 |
 
-  % Storm
-  r4 e'8\mf( fis' g4 fis) |
-  
-  
-  g 4. r4 |
-
-  % Alone in the snow
+  % II. THE WINTER STORM
+  % Trumpet enters only after oboe's phrase
   r1 |
-  e'4\p( g') |
-  b'2( a') |
-  g'1 |
-  
-  
+  r1 |
+  e'4\mf( fis'8 g' a'4 fis') |
+  g2. r4 |
 
+  % III. ALONE IN THE SNOW
+  % Trumpet answers the oboe's melancholy
+  r1 |
+  r2 e'4\p( g') |
+  b'4( a) |
+  g1 |
 
-  % Struggle
-  e'4\f( g b g) |
+  % IV. THE STRUGGLE
+  % Strong trumpet response
+  r2 e4\f( g) |
   a2( g4 fis) |
-  e4( fis g a) |
-  b2( a) |
+  e2( fis4 g a'2 b) |
+  aes2 |
 
-  % First light
-  g2\mp( fis4 e) |
-  d2( g4 fis) |
+  % V. THE FIRST LIGHT
+  % A final distant answer
+  r2 g4\mp( fis') |
   e2( d4 b) |
-  d 2\pp
+  d'2( e'4 fis') |
+  gis'1\pp
 }
 
 % ==========================================
