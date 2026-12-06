@@ -4,7 +4,7 @@
 \header {
   title = "Allegro"
   subtitle = "Divertimento No. 4, KV 439b"
-  composer = "W. A. Mozart"
+  composer = "M.M ALHALLAQ"
   tagline = ##f
 }
 
@@ -14,7 +14,7 @@ global = {
   \tempo "Allegro" 4 = 140
 }
 
-melody = \relative c'' {
+violin = \relative c'' {
   \global
   \dynamicUp
 
@@ -114,9 +114,9 @@ pianoLH = \relative c {
 \score {
   <<
     \new Staff \with {
-      instrumentName = "Melody"
-      shortInstrumentName = "Mel."
-    } \melody
+      instrumentName = "violin"
+      shortInstrumentName = "violin."
+    } \violin
 
     \new PianoStaff \with {
       instrumentName = "Piano"
