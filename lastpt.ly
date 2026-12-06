@@ -2,201 +2,136 @@
 \version "2.24.0"
 
 \header {
-  title = "A Morning Without Sorrows"
-  subtitle = "Nocturne No. 3"
-  composer = "Original Composition"
-  instrument = "B-flat Trumpet and Piano"
+  title = "Allegro"
+  subtitle = "Divertimento No. 4, KV 439b"
+  composer = "W. A. Mozart"
   tagline = ##f
 }
 
 global = {
-  \key d \major
-  \time 4/4
-  \tempo "Allegro giocoso" 4 = 100
+  \time 3/4
+  \key f \major
+  \tempo "Allegro" 4 = 140
 }
 
-% TRUMPET MELODY
-% Written in concert pitch, transposed for Bb trumpet below.
-
-trumpetMusic = \relative c'' {
+melody = \relative c'' {
   \global
-  \clef treble
-
-  \mark \markup { \bold "I. The Sun Comes Out" }
   \dynamicUp
 
-  d4\mf( fis8 a) a4( fis) |
-  e4( fis8 g) a2 |
-  b4( a8 fis) e4( d) |
-  fis2( a4) r4 |
+  c2\ff ees2 |
+  g2 r4 f8 f8 |
+  a4 g8 g8 f4 g8 g8 |
+  ees4 d4 r2 |
+  d2( ees2) |
+  f2( ees2) |
 
-  d4( e8 fis) a4( b) |
-  cis4( b8 a) fis2 |
-  e4( fis8 g) a4( fis) |
-  d1\fermata |
+  g4-. g4-. f8( ees8 d8 c8) |
+  d4-. ees4-. f4 r4 |
+  r4 bes'2 bes8( a8) |
+  bes8( a8) g2 fis4 |
+  fis8( g8 a8 bes8 a8) g8( fis8 ees8) |
+  d4 r4 r4 bes'8( a8) |
 
-  \mark \markup { \bold "II. Dancing in the Streets" }
+  bes4 r4 r8 bes8( c8 bes8) |
+  d8-. d8-. c8-. bes8-. a8-. g8-. f8-. ees8-. |
+  f8( ees8 d8 c8) r4 r4 |
+  r4 d2\p g4 |
+  a4( gis4) r4 bes8( a8) |
+  g4 f2. |
 
-  a'4\mf( fis8 d) fis4( a) |
-  b4( a8 fis) e4( fis) |
-  g4( b8 a) fis4( e) |
-  d2( fis4) a4 |
-
-  b4( d8 cis) b4( a) |
-  fis4( a8 b) d2 |
-  cis4( b8 a) fis4( e) |
-  d1 |
-
-  \mark \markup { \bold "III. Pure Happiness" }
-
-  fis4\f( a8 d) d4( cis) |
-  b4( a8 fis) a2 |
-  d4( cis8 b) a4( fis) |
-  g2( a4) b4 |
-
-  cis4( d8 e) fis4( e) |
-  d4( b8 a) fis2 |
-  a4( b8 cis) d4( fis) |
-  e1\fermata |
-
-  \mark \markup { \bold "IV. A Celebration of Life" }
-
-  d8\f( fis a d) cis4( b) |
-  a8( b cis d) fis4( e) |
-  d4( cis8 b) a4( fis) |
-  g2( b4) d4 |
-
-  fis4( e8 d) cis4( b) |
-  a4( fis8 e) d2 |
-  fis8( a b cis) d4( e) |
-  d1\fermata\ff
-
-  \bar "|."
+  g4\p f2 g4 |
+  a4( gis4) r4 bes8( a8) |
+  g2( f2) |
+  d4( ees4 d4 c4)
 }
-
-% PIANO RIGHT HAND
 
 pianoRH = \relative c' {
   \global
-  \clef treble
 
-  <d fis a>4 <d fis a> <d fis a> <d fis a> |
-  <a cis e>4 <a cis e> <a cis e> <a cis e> |
-  <b d fis>4 <b d fis> <b d fis> <b d fis> |
-  <g b d>4 <g b d> <a cis e> <a cis e> |
+  c2 f2 |
+  g2 r4 f8 f8 |
+  a4 g8 g8 f4 g8 g8 |
+  ees4 d4 r2 |
+  <d f>2( <ees g>2) |
+  <f a>2( <ees g>2) |
 
-  <d fis a>4 <d fis a> <d fis a> <d fis a> |
-  <a cis e>4 <a cis e> <a cis e> <a cis e> |
-  <g b d>4 <g b d> <a cis e> <a cis e> |
-  <d fis a>1 |
+  r4 <c ees>4 r4 <c ees>4 |
+  <d f>4-. <ees g>4-. <f a>4 r4 |
+  <bes d>1 |
+  <bes, g'>1 |
+  <d f>8( <ees g>8 <f a>8 <g bes>8 <f a>8 <ees g>8 <d f>8 <c ees>8) |
+  <d f>4 r4 r4 <bes' d>4 |
 
-  <d fis a>4 <d fis a> <d fis a> <d fis a> |
-  <b d fis>4 <b d fis> <a cis e> <a cis e> |
-  <g b d>4 <g b d> <a cis e> <a cis e> |
-  <d fis a>4 <d fis a> <d fis a> <d fis a> |
+  <bes d>8( <a c>8 <g bes>8 <f a>8)
+  <g bes>8( <a c>8 <bes d>8 <c ees>8) |
+  <d f>8 <c ees>8 <bes d>8 <a c>8
+  <g bes>8 <f a>8 <ees g>8 <d f>8 |
+  <f a>8 <ees g>8 <d f>8 <c ees>8
+  <bes d>8 <c ees>8 <d f>8 <ees g>8 |
+  <f a>4 <f a>4 <f a>4 <f a>4 |
+  <g bes>4 <f a>4 <ees g>4 <d f>4 |
+  <c ees>1 |
 
-  <b d fis>4 <b d fis> <b d fis> <b d fis> |
-  <d fis a>4 <d fis a> <d fis a> <d fis a> |
-  <a cis e>4 <a cis e> <a cis e> <a cis e> |
-  <d fis a>1 |
-
-  <d fis a>4 <d fis a> <d fis a> <d fis a> |
-  <b d fis>4 <b d fis> <b d fis> <b d fis> |
-  <d fis a>4 <d fis a> <a cis e> <a cis e> |
-  <g b d>4 <g b d> <g b d> <g b d> |
-
-  <a cis e>4 <a cis e> <a cis e> <a cis e> |
-  <d fis a>4 <d fis a> <d fis a> <d fis a> |
-  <a cis e>4 <a cis e> <d fis a> <d fis a> |
-  <a cis e>1 |
-
-  <d fis a>4 <d fis a> <d fis a> <d fis a> |
-  <b d fis>4 <b d fis> <a cis e> <a cis e> |
-  <d fis a>4 <d fis a> <a cis e> <a cis e> |
-  <g b d>4 <g b d> <g b d> <g b d> |
-
-  <d fis a>4 <d fis a> <a cis e> <a cis e> |
-  <d fis a>4 <d fis a> <d fis a> <d fis a> |
-  <a cis e>4 <a cis e> <d fis a> <d fis a> |
-  <d fis a>1\fermata
+  <f a>8-. <f a>8-. <f a>8-. <f a>8-.
+  <f a>8-. <f a>8-. <f a>8-. <f a>8-. |
+  <g bes>8-. <g bes>8-. <g bes>8-. <g bes>8-.
+  <g bes>8-. <g bes>8-. <g bes>8-. <g bes>8-. |
+  <a c>4 <g bes>4 <f a>4 <ees g>4 |
+  <d f>1
 }
-
-% PIANO LEFT HAND: energetic bass and chord accompaniment
 
 pianoLH = \relative c {
   \global
   \clef bass
 
-  d4 a' d, a' |
-  a,4 e' a, e' |
-  b4 fis' b, fis' |
-  g,4 d' a, e' |
+  f2 bes2 |
+  d2 r4 d8 d8 |
+  f4 ees8 ees8 d4 ees8 ees8 |
+  c4 bes4 r2 |
+  bes4 f'4 bes,4 f'4 |
+  c4 g'4 c,4 g'4 |
 
-  d4 a' d, a' |
-  a,4 e' a, e' |
-  g,4 d' a, e' |
-  d1 |
+  bes,4 f'4 bes,4 f'4 |
+  d4 a'4 d,4 a'4 |
+  g4 d'4 g,4 d'4 |
+  ees4 bes'4 ees,4 bes'4 |
+  f4 c'4 f,4 c'4 |
+  bes4 f'4 bes,4 f'4 |
 
-  d4 a' d, a' |
-  b,4 fis' b, fis' |
-  g,4 d' a, e' |
-  d4 a' d, a' |
+  g4 d'4 g,4 d'4 |
+  ees4 bes'4 ees,4 bes'4 |
+  f4 c'4 f,4 c'4 |
+  bes2 f'2 |
+  ees2 bes'2 |
+  c,2 g'2 |
 
-  b,4 fis' b, fis' |
-  d4 a' d, a' |
-  a,4 e' a, e' |
-  d1 |
-
-  d4 a' d, a' |
-  b,4 fis' b, fis' |
-  d4 a' a, e' |
-  g,4 d' g, d' |
-
-  a,4 e' a, e' |
-  d4 a' d, a' |
-  a,4 e' d a' |
-  a,1 |
-
-  d4 a' d, a' |
-  b,4 fis' a, e' |
-  d4 a' a, e' |
-  g,4 d' g, d' |
-
-  d4 a' a, e' |
-  d4 a' d, a' |
-  a,4 e' d a' |
-  d1\fermata
+  f2 c'2 |
+  bes2 f'2 |
+  es2 f'2 |
+  bes,4 b'4 bes,13 a'4
 }
 
 \score {
   <<
     \new Staff \with {
-      instrumentName = "B-flat Trumpet"
-      shortInstrumentName = "Tpt."
-      midiInstrument = "trumpet"
-    } {
-      \transpose c d \trumpetMusic
-    }
+      instrumentName = "Melody"
+      shortInstrumentName = "Mel."
+    } \melody
 
     \new PianoStaff \with {
       instrumentName = "Piano"
       shortInstrumentName = "Pno."
     } <<
-      \new Staff \with {
-        midiInstrument = "acoustic grand"
-      } {
-        \pianoRH
-      }
-
-      \new Staff \with {
-        midiInstrument = "acoustic grand"
-      } {
-        \pianoLH
-      }
+      \new Staff = "RH" \pianoRH
+      \new Staff = "LH" \pianoLH
     >>
   >>
 
-  \layout { }
-  \midi { }
+  \layout {
+    indent = 15\mm
+  }
+
+  \midi {
+    \tempo 4 = 120
+  }
 }
-</score>
