@@ -5,17 +5,17 @@
   title = "Nocturne No. 2"
   subtitle = "Letters Never Sent"
   composer = "Original Composition"
-  instrument = "B-flat Trumpet and Piano"
-  tagline = f
+  instrument = "B-flat Oboe"
+  tagline = ##f
 }
 
 global = {
-  \key b \minor
-  \time 4
-  \tempo "allegro, molto espressivo" 4 = 150
+  \key d \minor
+  \time 4/4
+  \tempo "allegro, molto espressivo" 4 = 200
 }
 
-% Trumpet melody: concert pitch in D minor
+% oboe melody: concert pitch in D minor
 trumpetMusic = \relative c'' {
   \global
   \clef treble
@@ -138,28 +138,19 @@ pianoLH = \relative c {
 \score {
   <<
     \new Staff \with {
-      instrumentName = "B♭ Trumpet"
-      shortInstrumentName = "Tpt."
-      midiInstrument = "trumpet"
+      instrumentName = "B♭ ob."
+      shortInstrumentName = "ob.."
+      midiInstrument = "oboe"
     } {
       \transpose c d \trumpetMusic
     }
 
-    \new PianoStaff \with {
-      instrumentName = "Piano"
-      shortInstrumentName = "Pno."
+    \new Staff \with {
+      instrumentName = "trumpet"
+      shortInstrumentName = "Tpt."
     } <<
-      \new Staff \with {
-        midiInstrument = "acoustic grand"
-      } {
-        \pianoRH
-      }
-
-      \new Staff \with {
-        midiInstrument = "acoustic grand"
-      } {
-        \pianoLH
-      }
+      
+      
     >>
   >>
 
