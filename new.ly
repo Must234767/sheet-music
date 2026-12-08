@@ -51,7 +51,7 @@ horn = \relative c' {
   ees4 g c ees |
   d4 c bes g |
   aes4 c bes g |
-  c1 \bar "|."
+  c,1 \bar "|."
 }
 
 % ==========================================
@@ -70,14 +70,14 @@ bassoon = \relative c {
   g2 f4 ees |
 
   c4 g' c ees |
-  g4 f ees d |
+  g,4 f ees d |
   c4 ees g bes |
   c2 g |
 
   c,4 ees g c |
   bes4 g f d |
   aes'4 g f ees |
-  c1
+  c,1
 }
 
 % ==========================================
@@ -87,11 +87,11 @@ bassoon = \relative c {
 flute = \relative c'' {
   \global
   \clef treble
-
-  R1*4
+ b4 d f
+  R1
   ees2 g |
   aes4 g f ees |
-  d2 f |
+  d,2 f |
   g1 |
 
   ees4 g bes c |
@@ -106,8 +106,8 @@ flute = \relative c'' {
 
   c4 ees g c |
   bes2 g |
-  aes4 bes c d |
-  c1
+  aes,4 bes c d |
+  c,1
 }
 
 % ==========================================
@@ -146,7 +146,7 @@ clarinet = \relative c' {
 
   R1*4
 
-  c2 ees |
+  c'2 ees |
   f2 g |
   aes4 g f ees |
   d1 |
@@ -161,7 +161,7 @@ clarinet = \relative c' {
   bes4 aes g f |
   g1 |
 
-  c4 ees g c |
+  c4 ees g c, |
   bes2 g |
   aes4 g f ees |
   c1
@@ -261,7 +261,7 @@ viola = \relative c' {
   g1 |
 
   ees'2 g |
-  f2 ees |
+  f,2 ees |
   d4 c bes g |
   c1
 }
